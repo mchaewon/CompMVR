@@ -132,7 +132,7 @@ MODE=restore bash scripts/inference.sh
 ---
 ## License
 
-This project is released under the Apache 2.0 license.
+This project is released under the [MIT License](LICENSE).
 
 ## Acknowledgments
 
